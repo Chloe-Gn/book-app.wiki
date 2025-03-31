@@ -16,4 +16,5 @@ In the app.component.ts file, I used the Router service and the Ng OnInit Hook.
     this.router.resetConfig([...this.router.config, ...dynamicRoutes]);
   }
 `
+
 This allows to fetch categories from the database, then to create routes for each of them and and add those routes to the app.route.ts file.
